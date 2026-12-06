@@ -1,0 +1,38 @@
+{
+  "name": "pdf-redaction-check",
+  "version": "1.0.0",
+  "description": "Report text that is still extractable under dark filled rectangles in a PDF. Read only.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "pdf-redaction-check": "bin/pdf-redaction-check.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "privacy",
+    "cli"
+  ],
+  "files": [
+    "src",
+    "bin",
+    "LICENSE",
+    "README.md"
+  ],
+  "dependencies": {
+    "pdfjs-dist": "4.10.38"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
